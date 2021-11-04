@@ -9,3 +9,7 @@ golang -> cgi
 2. masterブランチにリリースタグ付け
 3. masterブランチ（タグ1.0）をdevelopブランチにマージ
 4. releaseブランチの削除
+
+
+## ラズパイメモ
+dir: /home/ubuntu/work/go/web
